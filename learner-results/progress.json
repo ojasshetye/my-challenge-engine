@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-02-06T11:31:55.811Z",
+  "lastUpdated": "2026-05-16T09:25:47.620Z",
   "pathway": {
     "name": "Modern React Engineer",
     "version": "1.0.0",
-    "overallScore": 17,
+    "overallScore": 0,
     "completionPercentage": 0,
     "badgeLevel": "none",
     "totalChallenges": 53,
@@ -13,13 +13,12 @@
     "01-react-fundamentals": {
       "courseId": "01-react-fundamentals",
       "courseName": "React Fundamentals",
-      "averageScore": ,
+      "averageScore": 0,
       "completionPercentage": 0,
       "badgeLevel": "none",
       "totalChallenges": 23,
       "completedChallenges": 0,
       "challenges": {}
-      }
     },
     "02-redux-rtk-query": {
       "courseId": "02-redux-rtk-query",

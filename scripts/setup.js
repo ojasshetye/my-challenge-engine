@@ -41,6 +41,8 @@ console.log('This may take a few minutes...\n');
 console.log('📦 Step 1/6: Installing root dependencies...');
 try {
   execSync('npm install', { cwd: REPO_ROOT, stdio: 'inherit' });
+  execSync('npm install express@4', { cwd: REPO_ROOT, stdio: 'inherit' });
+  execSync('npm install cors', { cwd: REPO_ROOT, stdio: 'inherit' });
   console.log('✅ Root dependencies installed\n');
 } catch (error) {
   console.error('❌ Failed to install root dependencies');

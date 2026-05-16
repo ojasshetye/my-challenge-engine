@@ -47,7 +47,12 @@ app.use(express.json());
 function getProgress() {
   const path = join(ROOT, 'learner-results', 'progress.json');
   if (!existsSync(path)) return null;
-  return JSON.parse(readFileSync(path, 'utf-8'));
+  try {
+    return JSON.parse(readFileSync(path, 'utf-8'));
+  } catch (error) {
+    console.error(`Failed to parse progress file at ${path}:`, error.message);
+    return null;
+  }
 }
 
 function getPathway() {
